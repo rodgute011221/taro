@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    // Environmet
+    "target": "es6",
+
+    // Module
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "allowImportingTsExtensions": true,
+    "allowArbitraryExtensions": true,
+
+    // Output
+    "noEmit": true
+  }
+}

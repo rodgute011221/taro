@@ -1,0 +1,7 @@
+{
+  "name": "@plugins/in",
+  "version": "1.0.0",
+  "dependencies": {
+    "@plugins/excel": "^1.0.0"
+  }
+}
